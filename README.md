@@ -71,7 +71,20 @@ ARGUS=/path/to/argus RA=/path/to/ra .venv/bin/python code/review_map_validation.
 
 # 6. Write the report's tables and figures to report/generated/
 .venv/bin/python code/report_study.py
+
+# 7. Testbed: send live flows on loopback and compare Argus with the action map
+#    (Linux, root, Argus 5 built with XDR support; about 2 minutes)
+sudo .venv/bin/python testbed/run_testbed.py --out results/testbed --argus-bin /path/to/argus/bin
+.venv/bin/python testbed/analyze_testbed.py --dir results/testbed
+
+# 8. Build the final report's tables and figures from the saved results (no data needed)
+.venv/bin/python code/make_assets.py --results results --testbed results/testbed --out report
 ```
+
+Step 7 keeps all traffic on the loopback interface (ports 20000 to 29999); `--quick` runs a
+short smoke test. The committed run in `results/testbed/` is from one Linux host with
+Argus 5.0.4. TCP numbers depend on the kernel's acknowledgement timing and will differ slightly
+on another machine; UDP numbers should not.
 
 To try a single detector first (a few minutes):
 
@@ -81,7 +94,8 @@ To try a single detector first (a few minutes):
 
 Saved models and per-flow scores are too large for the repository, so step 6 needs steps 2
 and 3. The results themselves are included: `results/study/*/metrics.json` has the main
-numbers for every seed, and `results/review/*.json` has the results of steps 4 and 5.
+numbers for every seed, and `results/review/*.json` has the results of steps 4 and 5, and `results/testbed/` has the
+raw records (`flows.json`, 1,008 flows) and the summary of step 7.
 
 ## Code
 
@@ -101,6 +115,9 @@ numbers for every seed, and `results/review/*.json` has the results of steps 4 a
 | `review_map_validation.py` | Comparison of the action map with Argus on synthetic captures |
 | `review_summary.py`, `review_stats.py`, `review_aggregate.py`, `review_run.sh` | Run and summarise the checks above |
 | `report_study.py` | Tables and figures for the report |
+| `make_assets.py` | Tables and figures of the final report, from the saved results |
+| `../testbed/run_testbed.py` | Sends live flows on loopback, captures them and extracts Argus records |
+| `../testbed/analyze_testbed.py` | Compares the Argus records with the action map |
 
 ## Reused code
 
