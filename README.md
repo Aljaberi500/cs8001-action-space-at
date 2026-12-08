@@ -126,11 +126,10 @@ published methods, which the report cites. We use the libraries listed above and
 
 ## Contributions
 
-*To be confirmed by both authors before submission.*
-
-- **Ali Aljaberi:** the feature audit, the action map and its tests, the action-space and
-  feature-space attacks, training and evaluation of the detectors, the threshold protocols,
-  and the ablation and parameter study.
-- **Hazaa AlAmeri:** the attack-strength checks, the per-category analysis, the comparison
-  of the action map with Argus, and the attackers beyond the modelled actions.
-- **Both:** the design of the study, the interpretation of the results and the report.
+- **Ali Aljaberi:** the feature audit; the action-to-feature map and its tests; the
+  action-space attack; the training and evaluation pipeline; the ablation and parameter study.
+- **Hazaa AlAmeri:** validation of the method: the live-traffic testbed (traffic generator,
+  capture, Argus pipeline and analysis), the attack-strength checks, the attackers beyond the
+  modelled actions, and the per-category analysis.
+- **Both:** the threat model and action set, the choice of baselines, the statistical analysis,
+  the literature review, the interpretation of the results and the report.
