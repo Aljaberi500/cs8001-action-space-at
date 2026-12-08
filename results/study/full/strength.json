@@ -1,0 +1,35 @@
+{
+ "n_flows": 5000,
+ "results": {
+  "act:large": {
+   "standard": 81.17999999999999,
+   "strong": 81.17333333333333,
+   "max_drop": 0.01999999999999602,
+   "n_seeds": 3
+  },
+  "fscon:large": {
+   "standard": 81.22,
+   "strong": 81.21333333333332,
+   "max_drop": 0.01999999999999602,
+   "n_seeds": 3
+  },
+  "pgd:large": {
+   "standard": 75.46666666666665,
+   "strong": 75.42666666666666,
+   "max_drop": 0.0799999999999983,
+   "n_seeds": 3
+  },
+  "pgdq:large": {
+   "standard": 78.71333333333332,
+   "strong": 78.67999999999999,
+   "max_drop": 0.0799999999999983,
+   "n_seeds": 3
+  },
+  "clean": {
+   "standard": 67.06,
+   "strong": 67.06,
+   "max_drop": 0.0,
+   "n_seeds": 3
+  }
+ }
+}

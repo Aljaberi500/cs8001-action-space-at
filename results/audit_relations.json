@@ -1,0 +1,76 @@
+{
+ "train": [
+  [
+   "\\texttt{smean} $= \\lfloor \\texttt{sbytes}/\\texttt{spkts} + \\tfrac12 \\rfloor$",
+   100.0,
+   175341
+  ],
+  [
+   "\\texttt{dmean} $= \\lfloor \\texttt{dbytes}/\\texttt{dpkts} + \\tfrac12 \\rfloor$",
+   100.0,
+   91059
+  ],
+  [
+   "\\texttt{rate} $= (\\texttt{spkts}+\\texttt{dpkts}-1)/\\texttt{dur}$",
+   100.0,
+   172684
+  ],
+  [
+   "\\texttt{sload} $= 8\\,\\texttt{sbytes}(\\texttt{spkts}-1)/(\\texttt{spkts}\\,\\texttt{dur})$",
+   99.99941981898353,
+   172360
+  ],
+  [
+   "\\texttt{dload} $= 8\\,\\texttt{dbytes}(\\texttt{dpkts}-1)/(\\texttt{dpkts}\\,\\texttt{dur})$",
+   99.99890171442378,
+   91051
+  ],
+  [
+   "\\texttt{sinpkt} $\\le 1000\\,\\texttt{dur}/(\\texttt{spkts}-1)$",
+   97.58818751450453,
+   172360
+  ],
+  [
+   "\\texttt{tcprtt} $= \\texttt{synack}+\\texttt{ackdat}$",
+   100.0,
+   79041
+  ]
+ ],
+ "test": [
+  [
+   "\\texttt{smean} $= \\lfloor \\texttt{sbytes}/\\texttt{spkts} + \\tfrac12 \\rfloor$",
+   100.0,
+   82332
+  ],
+  [
+   "\\texttt{dmean} $= \\lfloor \\texttt{dbytes}/\\texttt{dpkts} + \\tfrac12 \\rfloor$",
+   100.0,
+   46326
+  ],
+  [
+   "\\texttt{rate} $= (\\texttt{spkts}+\\texttt{dpkts}-1)/\\texttt{dur}$",
+   98.46280504288417,
+   81382
+  ],
+  [
+   "\\texttt{sload} $= 8\\,\\texttt{sbytes}(\\texttt{spkts}-1)/(\\texttt{spkts}\\,\\texttt{dur})$",
+   98.39635983520876,
+   81315
+  ],
+  [
+   "\\texttt{dload} $= 8\\,\\texttt{dbytes}(\\texttt{dpkts}-1)/(\\texttt{dpkts}\\,\\texttt{dur})$",
+   99.86393382432345,
+   46301
+  ],
+  [
+   "\\texttt{sinpkt} $\\le 1000\\,\\texttt{dur}/(\\texttt{spkts}-1)$",
+   98.44801082211154,
+   81315
+  ],
+  [
+   "\\texttt{tcprtt} $= \\texttt{synack}+\\texttt{ackdat}$",
+   100.0,
+   41205
+  ]
+ ]
+}

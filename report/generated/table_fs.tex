@@ -1,0 +1,19 @@
+\begin{tabular}{@{}llccccc@{}}
+\toprule
+ & & Realizable & \multicolumn{2}{c}{Unconstrained FS-PGD, $\epsilon_M$} & \multicolumn{2}{c}{Constrained FS-PGD, $\epsilon_M$} \\
+\cmidrule(lr){4-5}\cmidrule(l){6-7}
+Features & Detector (trained at large) & robust TPR & robust TPR & \% inconsistent & robust TPR & \% inconsistent \\
+\midrule
+all features & Neural Network (MLP) & 67.1\,$\pm$\,2.7 & 0.7\,$\pm$\,0.6 & 100 & 69.0\,$\pm$\,0.7 & 100 \\
+all features & Free-edit (PGD-AT), $\epsilon_L$ & 75.0\,$\pm$\,1.4 & 53.2\,$\pm$\,8.3 & 100 & 73.7\,$\pm$\,2.0 & 100 \\
+all features & Free-edit (PGD-AT), $\epsilon_L/4$ & 78.6\,$\pm$\,1.5 & 69.8\,$\pm$\,1.2 & 96 & 80.0\,$\pm$\,0.9 & 98 \\
+all features & Limited-edit (FS-AT), $\epsilon_L$ & 81.5\,$\pm$\,0.7 & 2.2\,$\pm$\,1.4 & 100 & 81.8\,$\pm$\,0.9 & 99 \\
+all features & {Action-AT, large} & 81.5\,$\pm$\,0.4 & 0.9\,$\pm$\,0.9 & 100 & 74.9\,$\pm$\,1.1 & 100 \\
+\midrule
+TTL-free & Neural Network (MLP) & 22.3\,$\pm$\,4.0 & 0.4\,$\pm$\,0.3 & 100 & 54.9\,$\pm$\,5.4 & 100 \\
+TTL-free & Free-edit (PGD-AT), $\epsilon_L$ & 59.6\,$\pm$\,10.6 & 43.8\,$\pm$\,11.9 & 100 & 67.0\,$\pm$\,10.7 & 100 \\
+TTL-free & Free-edit (PGD-AT), $\epsilon_L/4$ & 76.0\,$\pm$\,2.0 & 68.3\,$\pm$\,1.6 & 97 & 78.4\,$\pm$\,0.7 & 99 \\
+TTL-free & Limited-edit (FS-AT), $\epsilon_L$ & 78.5\,$\pm$\,0.5 & 1.7\,$\pm$\,1.4 & 100 & 79.3\,$\pm$\,0.7 & 99 \\
+TTL-free & {Action-AT, large} & 78.4\,$\pm$\,1.9 & 0.4\,$\pm$\,0.5 & 100 & 67.0\,$\pm$\,4.3 & 100 \\
+\bottomrule
+\end{tabular}

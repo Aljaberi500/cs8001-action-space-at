@@ -1,0 +1,35 @@
+\begin{tabular}{@{}llccc@{}}
+\toprule
+Threshold (FPR target) & Detector & Measured FPR & Clean TPR & Robust TPR (large) \\
+\midrule
+test, 0.1\% FPR & Neural Network (MLP) & 0.1\,$\pm$\,0.0 & 58.8\,$\pm$\,4.0 & 9.3\,$\pm$\,2.4 \\
+test, 0.1\% FPR & Free-edit (PGD-AT), $\epsilon_L$ & 0.1\,$\pm$\,0.0 & 62.8\,$\pm$\,8.7 & 24.3\,$\pm$\,9.8 \\
+test, 0.1\% FPR & Limited-edit (FS-AT), $\epsilon_L$ & 0.1\,$\pm$\,0.0 & 57.8\,$\pm$\,6.7 & 52.1\,$\pm$\,4.3 \\
+test, 0.1\% FPR & \textbf{Action-AT, large} & 0.1\,$\pm$\,0.0 & 59.6\,$\pm$\,2.7 & 51.6\,$\pm$\,5.4 \\
+ & \emph{Action-AT $-$ FS-AT} &  & +1.8 [-2.3, +5.9] & -0.5 [-5.2, +4.3] \\
+\midrule
+test, 1\% FPR & Neural Network (MLP) & 1.0\,$\pm$\,0.0 & 81.3\,$\pm$\,1.0 & 22.3\,$\pm$\,4.0 \\
+test, 1\% FPR & Free-edit (PGD-AT), $\epsilon_L$ & 1.0\,$\pm$\,0.0 & 80.2\,$\pm$\,1.4 & 59.6\,$\pm$\,10.6 \\
+test, 1\% FPR & Limited-edit (FS-AT), $\epsilon_L$ & 1.0\,$\pm$\,0.0 & 80.2\,$\pm$\,0.6 & 78.5\,$\pm$\,0.5 \\
+test, 1\% FPR & \textbf{Action-AT, large} & 1.0\,$\pm$\,0.0 & 80.8\,$\pm$\,0.9 & 78.4\,$\pm$\,1.9 \\
+ & \emph{Action-AT $-$ FS-AT} &  & +0.6 [-0.1, +1.3] & -0.1 [-1.6, +1.4] \\
+\midrule
+test, 5\% FPR & Neural Network (MLP) & 5.0\,$\pm$\,0.0 & 89.1\,$\pm$\,0.5 & 41.2\,$\pm$\,12.3 \\
+test, 5\% FPR & Free-edit (PGD-AT), $\epsilon_L$ & 5.0\,$\pm$\,0.0 & 88.6\,$\pm$\,0.7 & 76.5\,$\pm$\,4.3 \\
+test, 5\% FPR & Limited-edit (FS-AT), $\epsilon_L$ & 5.0\,$\pm$\,0.0 & 89.0\,$\pm$\,0.4 & 86.4\,$\pm$\,1.0 \\
+test, 5\% FPR & \textbf{Action-AT, large} & 5.0\,$\pm$\,0.0 & 88.9\,$\pm$\,0.4 & 87.1\,$\pm$\,0.9 \\
+ & \emph{Action-AT $-$ FS-AT} &  & -0.1 [-0.4, +0.3] & +0.7 [-0.2, +1.6] \\
+\midrule
+validation, 1\% & Neural Network (MLP) & 4.2\,$\pm$\,0.2 & 88.2\,$\pm$\,0.5 & 38.4\,$\pm$\,11.4 \\
+validation, 1\% & Free-edit (PGD-AT), $\epsilon_L$ & 4.0\,$\pm$\,0.4 & 87.4\,$\pm$\,0.8 & 74.0\,$\pm$\,6.0 \\
+validation, 1\% & Limited-edit (FS-AT), $\epsilon_L$ & 3.9\,$\pm$\,0.2 & 87.5\,$\pm$\,0.5 & 84.6\,$\pm$\,1.1 \\
+validation, 1\% & \textbf{Action-AT, large} & 4.1\,$\pm$\,0.2 & 87.8\,$\pm$\,0.5 & 85.5\,$\pm$\,0.9 \\
+ & \emph{Action-AT $-$ FS-AT} &  & +0.3 [-0.0, +0.7] & +0.9 [+0.1, +1.8] \\
+\midrule
+held-out half, 1\% & Neural Network (MLP) & 0.9\,$\pm$\,0.0 & 81.0\,$\pm$\,1.0 & 21.9\,$\pm$\,3.8 \\
+held-out half, 1\% & Free-edit (PGD-AT), $\epsilon_L$ & 0.9\,$\pm$\,0.0 & 79.8\,$\pm$\,1.3 & 58.9\,$\pm$\,10.6 \\
+held-out half, 1\% & Limited-edit (FS-AT), $\epsilon_L$ & 0.9\,$\pm$\,0.0 & 79.9\,$\pm$\,0.6 & 78.3\,$\pm$\,0.4 \\
+held-out half, 1\% & \textbf{Action-AT, large} & 0.9\,$\pm$\,0.1 & 80.4\,$\pm$\,0.9 & 78.1\,$\pm$\,2.1 \\
+ & \emph{Action-AT $-$ FS-AT} &  & +0.5 [-0.2, +1.1] & -0.1 [-1.7, +1.4] \\
+\bottomrule
+\end{tabular}

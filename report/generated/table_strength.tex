@@ -1,0 +1,16 @@
+\begin{tabular}{@{}llcccc@{}}
+\toprule
+Features & Detector & Standard & Union & Standard $\to$ strong (subset) & Max.\ drop \\
+\midrule
+all features & Neural Network (MLP) & 67.1 & 67.1 & 67.1 $\to$ 67.1 & 0.00 \\
+all features & Free-edit (PGD-AT), $\epsilon_L/4$ & 78.6 & 78.6 & 78.7 $\to$ 78.7 & 0.08 \\
+all features & Free-edit (PGD-AT), $\epsilon_L$ & 75.0 & 75.0 & 75.5 $\to$ 75.4 & 0.08 \\
+all features & Limited-edit (FS-AT), $\epsilon_L$ & 81.5 & 81.5 & 81.2 $\to$ 81.2 & 0.02 \\
+all features & \textbf{Action-AT, large} & 81.5 & 81.5 & 81.2 $\to$ 81.2 & 0.02 \\
+TTL-free & Neural Network (MLP) & 22.3 & 22.3 & 21.8 $\to$ 21.7 & 0.04 \\
+TTL-free & Free-edit (PGD-AT), $\epsilon_L/4$ & 76.0 & 76.0 & 76.8 $\to$ 76.7 & 0.06 \\
+TTL-free & Free-edit (PGD-AT), $\epsilon_L$ & 59.6 & 59.6 & 58.1 $\to$ 57.8 & 0.68 \\
+TTL-free & Limited-edit (FS-AT), $\epsilon_L$ & 78.5 & 78.5 & 78.9 $\to$ 78.9 & 0.04 \\
+TTL-free & \textbf{Action-AT, large} & 78.4 & 78.4 & 77.4 $\to$ 77.3 & 0.04 \\
+\bottomrule
+\end{tabular}

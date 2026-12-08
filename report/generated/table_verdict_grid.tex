@@ -1,0 +1,36 @@
+\begin{tabular}{@{}lllcccccc@{}}
+\toprule
+ & & & Test thr.\ & Held-out & Validation & Test thr. & Test thr. & Novel \\
+Features & Budget & Baseline & $\delta{=}0.5/1/2$ & half & thr. & 0.1\% FPR & 5\% FPR & flows \\
+\midrule
+all features & small & Limited-edit (FS-AT), $\epsilon_S$ & A/A/A & A & E & -- & E & E \\
+all features & small & Free-edit (PGD-AT), $\epsilon_S$ & A/A/A & A & -- & B & -- & A \\
+all features & small & Free-edit (PGD-AT), $\epsilon_S/4$ & --/A/A & A & A & B & A & T \\
+all features & small & Neural Network (MLP) & A/A/A & A & A & A & A & A \\
+\midrule
+all features & medium & Limited-edit (FS-AT), $\epsilon_M$ & A/A/A & A & E & B & B & E \\
+all features & medium & Free-edit (PGD-AT), $\epsilon_M$ & --/A/A & A & A & -- & A & A \\
+all features & medium & Free-edit (PGD-AT), $\epsilon_M/4$ & A/A/A & A & -- & B & A & A \\
+all features & medium & Neural Network (MLP) & A/A/A & A & A & A & A & A \\
+\midrule
+all features & large & Limited-edit (FS-AT), $\epsilon_L$ & A/A/A & A & E & -- & B & E \\
+all features & large & Free-edit (PGD-AT), $\epsilon_L$ & A/A/A & A & A & -- & A & A \\
+all features & large & Free-edit (PGD-AT), $\epsilon_L/4$ & --/A/A & A & A & B & A & -- \\
+all features & large & Neural Network (MLP) & A/A/A & A & A & A & A & A \\
+\midrule
+TTL-free & small & Limited-edit (FS-AT), $\epsilon_S$ & A/A/A & A & A & -- & A & A \\
+TTL-free & small & Free-edit (PGD-AT), $\epsilon_S$ & A/A/A & A & A & B & -- & A \\
+TTL-free & small & Free-edit (PGD-AT), $\epsilon_S/4$ & --/A/A & A & A & -- & A & A \\
+TTL-free & small & Neural Network (MLP) & --/A/A & A & A & -- & A & A \\
+\midrule
+TTL-free & medium & Limited-edit (FS-AT), $\epsilon_M$ & A/A/A & A & A & A & A & A \\
+TTL-free & medium & Free-edit (PGD-AT), $\epsilon_M$ & --/--/A & -- & A & -- & A & -- \\
+TTL-free & medium & Free-edit (PGD-AT), $\epsilon_M/4$ & A/A/A & A & A & -- & A & A \\
+TTL-free & medium & Neural Network (MLP) & --/A/A & A & A & A & A & A \\
+\midrule
+TTL-free & large & Limited-edit (FS-AT), $\epsilon_L$ & --/--/E & -- & A & -- & -- & -- \\
+TTL-free & large & Free-edit (PGD-AT), $\epsilon_L$ & A/A/A & A & A & -- & A & A \\
+TTL-free & large & Free-edit (PGD-AT), $\epsilon_L/4$ & --/A/A & -- & A & -- & -- & -- \\
+TTL-free & large & Neural Network (MLP) & --/--/A & -- & A & -- & A & A \\
+\bottomrule
+\end{tabular}

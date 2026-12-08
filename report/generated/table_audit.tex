@@ -1,0 +1,13 @@
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Relation (records where it applies) & Train (\%) & Test (\%) \\
+\midrule
+\texttt{smean} $= \lfloor \texttt{sbytes}/\texttt{spkts} + \tfrac12 \rfloor$ & 100.00 & 100.00 \\
+\texttt{dmean} $= \lfloor \texttt{dbytes}/\texttt{dpkts} + \tfrac12 \rfloor$ & 100.00 & 100.00 \\
+\texttt{rate} $= (\texttt{spkts}+\texttt{dpkts}-1)/\texttt{dur}$ & 100.00 & 98.46 \\
+\texttt{sload} $= 8\,\texttt{sbytes}(\texttt{spkts}-1)/(\texttt{spkts}\,\texttt{dur})$ & 100.00 & 98.40 \\
+\texttt{dload} $= 8\,\texttt{dbytes}(\texttt{dpkts}-1)/(\texttt{dpkts}\,\texttt{dur})$ & 100.00 & 99.86 \\
+\texttt{sinpkt} $\le 1000\,\texttt{dur}/(\texttt{spkts}-1)$ & 97.59 & 98.45 \\
+\texttt{tcprtt} $= \texttt{synack}+\texttt{ackdat}$ & 100.00 & 100.00 \\
+\bottomrule
+\end{tabular}

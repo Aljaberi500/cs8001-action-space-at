@@ -1,0 +1,15 @@
+\begin{tabular}{@{}lrccccc@{}}
+\toprule
+Category & $n$ & Neural Network (MLP) & Free-edit (PGD-AT), $\epsilon_L$ & Limited-edit (FS-AT), $\epsilon_L$ & {Action-AT, large} & Random Forest$^\dagger$ \\
+\midrule
+Analysis & 677 & 98 $\to$ 72 & 95 $\to$ 93 & 99 $\to$ 99 & 98 $\to$ 98 & 75 $\to$ 1 \\
+Backdoor & 583 & 96 $\to$ 74 & 96 $\to$ 93 & 96 $\to$ 96 & 96 $\to$ 96 & 75 $\to$ 3 \\
+DoS & 4,089 & 92 $\to$ 66 & 92 $\to$ 86 & 92 $\to$ 92 & 92 $\to$ 91 & 86 $\to$ 10 \\
+Exploits & 11,132 & 88 $\to$ 63 & 89 $\to$ 77 & 89 $\to$ 89 & 89 $\to$ 88 & 83 $\to$ 22 \\
+Fuzzers & 6,062 & 27 $\to$ 18 & 25 $\to$ 22 & 28 $\to$ 28 & 28 $\to$ 28 & 22 $\to$ 1 \\
+Generic & 18,871 & 99 $\to$ 96 & 99 $\to$ 98 & 99 $\to$ 99 & 99 $\to$ 99 & 98 $\to$ 1 \\
+Reconnaissance & 3,496 & 70 $\to$ 13 & 65 $\to$ 23 & 55 $\to$ 45 & 67 $\to$ 48 & 90 $\to$ 1 \\
+Shellcode & 378 & 55 $\to$ 1 & 49 $\to$ 6 & 42 $\to$ 33 & 52 $\to$ 36 & 67 $\to$ 0 \\
+Worms & 44 & 79 $\to$ 44 & 80 $\to$ 69 & 81 $\to$ 80 & 79 $\to$ 78 & 81 $\to$ 13 \\
+\bottomrule
+\end{tabular}

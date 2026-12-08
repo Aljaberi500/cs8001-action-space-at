@@ -1,0 +1,14 @@
+\begin{tabular}{@{}llccccccl@{}}
+\toprule
+ & & \multicolumn{3}{c}{Clean TPR} & \multicolumn{3}{c}{Robust TPR (matched budget)} & \\
+\cmidrule(lr){3-5}\cmidrule(lr){6-8}
+Features & Budget & $\Delta$ & Holm $p$ & Lower bound & $\Delta$ & Holm $p$ & Lower bound & Family-wise verdict \\
+\midrule
+all features & small & +0.52 & 0.267 & -0.23 & +1.38 & 0.041 & +0.19 & Action-AT dominates \\
+all features & medium & +1.05 & 0.045 & +0.11 & +0.57 & 0.393 & -0.47 & Action-AT dominates \\
+all features & large & +0.84 & 0.121 & -0.11 & +0.02 & 1.000 & -0.64 & non-inferior on both axes \\
+TTL-free & small & +0.50 & 0.502 & -0.61 & +2.72 & 0.024 & +0.59 & Action-AT dominates \\
+TTL-free & medium & +0.94 & 0.086 & -0.02 & +1.06 & 0.121 & -0.14 & non-inferior on both axes \\
+TTL-free & large & +0.61 & 0.343 & -0.38 & -0.12 & 1.000 & -2.35 & inconclusive \\
+\bottomrule
+\end{tabular}

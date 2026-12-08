@@ -1,0 +1,35 @@
+{
+ "train_rows_raw": 175341,
+ "train_rows_dedup": 101267,
+ "fit_rows": 86078,
+ "val_rows": 15189,
+ "test_rows": 82332,
+ "test_novel_rows": 73789,
+ "fit_attack": 41971,
+ "fit_normal": 44107,
+ "eps_by_budget": {
+  "small": 0.23804232478141785,
+  "medium": 0.7581696510314941,
+  "large": 1.8221522569656372
+ },
+ "budgets": [
+  {
+   "name": "small",
+   "dt_max_s": 0.1,
+   "b_max_bytes": 16,
+   "k_max_pkts": 2
+  },
+  {
+   "name": "medium",
+   "dt_max_s": 0.5,
+   "b_max_bytes": 64,
+   "k_max_pkts": 8
+  },
+  {
+   "name": "large",
+   "dt_max_s": 2.0,
+   "b_max_bytes": 256,
+   "k_max_pkts": 32
+  }
+ ]
+}

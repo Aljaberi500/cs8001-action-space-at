@@ -1,0 +1,26 @@
+\begin{tabular}{@{}lccccccc@{}}
+\toprule
+ & Clean & \multicolumn{3}{c}{Robust TPR, action-space attack} & Robust (large) & & \\
+\cmidrule(lr){3-5}
+Detector (trained at) & TPR & small & medium & large & novel flows & AUROC & $n$ \\
+\midrule
+Random Forest$^\dagger$ & 79.8\,$\pm$\,0.5 & 15.1\,$\pm$\,0.4 & 8.9\,$\pm$\,0.4 & 3.9\,$\pm$\,0.5 & 3.8\,$\pm$\,0.5 & 97.9 & 10 \\
+Neural Network (MLP) & 81.3\,$\pm$\,1.0 & 68.5\,$\pm$\,5.2 & 55.7\,$\pm$\,11.0 & 22.3\,$\pm$\,4.0 & 18.7\,$\pm$\,3.3 & 97.7 & 10 \\
+\midrule
+Free-edit (PGD-AT), $\epsilon_S$ & 79.5\,$\pm$\,0.8 & 78.5\,$\pm$\,0.7 & 77.4\,$\pm$\,1.2 & 74.9\,$\pm$\,2.1 & 72.9\,$\pm$\,2.4 & 98.1 & 10 \\
+Free-edit (PGD-AT), $\epsilon_S/4$ & 81.3\,$\pm$\,1.0 & 77.5\,$\pm$\,1.4 & 71.6\,$\pm$\,4.3 & 43.5\,$\pm$\,14.6 & 39.4\,$\pm$\,15.0 & 98.1 & 10 \\
+\midrule
+Limited-edit (FS-AT), $\epsilon_S$ & 80.6\,$\pm$\,0.9 & 77.9\,$\pm$\,1.7 & 76.6\,$\pm$\,2.0 & 66.2\,$\pm$\,4.6 & 63.1\,$\pm$\,5.3 & 97.7 & 10 \\
+\textbf{Action-AT, small} & 81.1\,$\pm$\,1.1 & 80.7\,$\pm$\,1.1 & 79.6\,$\pm$\,1.4 & 70.5\,$\pm$\,5.7 & 67.5\,$\pm$\,6.4 & 97.7 & 10 \\
+\midrule
+Free-edit (PGD-AT), $\epsilon_M$ & 81.2\,$\pm$\,1.4 & 78.2\,$\pm$\,1.7 & 75.4\,$\pm$\,2.5 & 70.9\,$\pm$\,3.6 & 68.3\,$\pm$\,4.1 & 98.0 & 10 \\
+Free-edit (PGD-AT), $\epsilon_M/4$ & 79.9\,$\pm$\,0.9 & 78.6\,$\pm$\,0.6 & 77.1\,$\pm$\,1.8 & 72.6\,$\pm$\,6.3 & 70.5\,$\pm$\,7.0 & 98.1 & 10 \\
+Limited-edit (FS-AT), $\epsilon_M$ & 80.1\,$\pm$\,0.5 & 79.1\,$\pm$\,0.6 & 78.8\,$\pm$\,0.6 & 78.0\,$\pm$\,0.7 & 76.4\,$\pm$\,0.8 & 97.7 & 10 \\
+\textbf{Action-AT, medium} & 81.0\,$\pm$\,0.9 & 80.2\,$\pm$\,0.9 & 79.8\,$\pm$\,0.9 & 77.0\,$\pm$\,2.4 & 75.0\,$\pm$\,2.6 & 97.7 & 10 \\
+\midrule
+Free-edit (PGD-AT), $\epsilon_L$ & 80.2\,$\pm$\,1.4 & 74.8\,$\pm$\,4.0 & 68.2\,$\pm$\,10.8 & 59.6\,$\pm$\,10.6 & 55.8\,$\pm$\,11.3 & 97.9 & 10 \\
+Free-edit (PGD-AT), $\epsilon_L/4$ & 81.0\,$\pm$\,0.6 & 79.9\,$\pm$\,0.6 & 78.5\,$\pm$\,1.2 & 76.0\,$\pm$\,2.0 & 74.1\,$\pm$\,2.3 & 98.2 & 10 \\
+Limited-edit (FS-AT), $\epsilon_L$ & 80.2\,$\pm$\,0.6 & 79.4\,$\pm$\,0.5 & 79.1\,$\pm$\,0.6 & 78.5\,$\pm$\,0.5 & 77.0\,$\pm$\,0.6 & 97.7 & 10 \\
+\textbf{Action-AT, large} & 80.8\,$\pm$\,0.9 & 79.6\,$\pm$\,1.0 & 79.4\,$\pm$\,1.0 & 78.4\,$\pm$\,1.9 & 76.8\,$\pm$\,2.2 & 97.7 & 10 \\
+\bottomrule
+\end{tabular}

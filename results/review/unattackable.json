@@ -1,0 +1,26 @@
+{
+ "clean": {
+  "Analysis": 0.3,
+  "Backdoor": 0.2,
+  "DoS": 0.3,
+  "Exploits": 0.7,
+  "Fuzzers": 2.3,
+  "Generic": 0.0,
+  "Reconnaissance": 0.1,
+  "Shellcode": 0.1,
+  "Worms": 0.0,
+  "ALL": 0.5
+ },
+ "act:large": {
+  "Analysis": 8.7,
+  "Backdoor": 12.3,
+  "DoS": 24.0,
+  "Exploits": 49.4,
+  "Fuzzers": 49.0,
+  "Generic": 22.2,
+  "Reconnaissance": 34.7,
+  "Shellcode": 29.7,
+  "Worms": 71.6,
+  "ALL": 33.4
+ }
+}
